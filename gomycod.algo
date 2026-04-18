@@ -1,0 +1,20 @@
+algorithme: ex1;
+var: s:string;
+    i,n,wored,character,santans:integer;
+bigine
+wored=0;
+character=0;
+santans=0;
+read("%s",&s);
+n=size(s);
+for i=1 to n do
+    case of s[i] :
+        a..z : character=character+1;    
+        A..Z : character=character+1;
+        " " : wored=wored+1;
+        "." : santans=santans+1;
+  end for
+   ecrir("Longueur: ", characters, " caracteres");
+    ecrire("Nombre de mots: ", words);
+    ecrire("Nombre de voyelles: ", vowels);
+END
